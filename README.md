@@ -1,6 +1,6 @@
 # Zero Dawn v3 🚀
 
-![The-Whiz Portfolio Preview](public/assets/img/preview.webp)
+![v3.the-whiz.dev preview](docs/preview.webp)
 
 The third iteration of my personal portfolio website, featuring a **terminal-inspired aesthetic** with dark mode visuals, custom typography (Geist Mono), and electric violet accents.
 
