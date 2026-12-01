@@ -9,3 +9,12 @@ updates:
     directory: "/" # Location of package manifests
     schedule:
       interval: "monthly"
+    ignore:
+      # typescript-eslint (via eslint-config-next) does not support TypeScript 7.0
+      # yet; re-enable once it does.
+      - dependency-name: "typescript"
+        versions: [">= 7.0.0"]
+      # eslint-plugin-react (via eslint-config-next) calls APIs removed in
+      # ESLint 10; re-enable once it supports ESLint 10.
+      - dependency-name: "eslint"
+        versions: [">= 10.0.0"]
